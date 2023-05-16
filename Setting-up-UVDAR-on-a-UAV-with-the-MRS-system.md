@@ -19,6 +19,15 @@ If you are using multiple cameras, e.g. one oriented to the left, second to the 
 * `BLUEFOX_UV_LEFT=xxxx`
 * `BLUEFOX_UV_LEFT_EXPOSE_US=xxxx`
 and these variable names must also be included in the launch file below.
+Once the variables are set (if you added them to `.bashrc`, you need to source the file first, or open a new terminal), you can run e.g.
+```
+roslaunch uvdar_core rw_three_sided.launch
+```
+for setup with three cameras. However, you should make your own copy of the launcher file and modify it to correspond with your hardware setup.
+For example, you should correct the `tf` frames of the cameras based on the given UAV frame. These `tf` frames express the transformation of the camera **optical** frame w.r.t. the UAV body frame.
+In our system the optical frame has the Z axis forwards, X axis pointing right and Y axis pointing down.
+A UAV body frame has X axis pointing forwards, Y axis leftwards and Z upwards.
+
 
 
 These variables are 
