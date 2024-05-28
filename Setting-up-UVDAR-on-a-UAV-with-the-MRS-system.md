@@ -133,4 +133,4 @@ The resulting text file must be linked in the real-world `launch` file in the `c
 ```
 <rosparam param="calib_files" subst_value="true"> ["$(arg calibrations_folder)/camera_calibrations/calib_results_bf_uv_$(arg left).txt", "$(arg calibrations_folder)/camera_calibrations/calib_results_bf_uv_$(arg right).txt", "$(arg calibrations_folder)/camera_calibrations/calib_results_bf_uv_$(arg back).txt"] </rosparam>
 ```
-By default, we store our mask files in the `mrs_uav_general` ROS package, under `config/uvdar_calibrations/camera_calibrations` in the format of `calib_results_CC_uv_YYYY.png` where `CC` is the two-letter code for the camera type and `YYYY` is the camera device ID. 
+By default, we store our mask files in the [`mrs_uav_deployment`](https://github.com/ctu-mrs/mrs_uav_deployment) ROS package, under `config/uvdar_calibrations/camera_calibrations` in the format of `calib_results_CC_uv_YYYY.png` where `CC` is the two-letter code for the camera type and `YYYY` is the camera device ID. 
