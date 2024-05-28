@@ -102,7 +102,7 @@ In the real-world `launch` file for UVDAR you should set the `use_masks` paramet
 ```
  <rosparam param="mask_file_names" subst_value="True"> ["$(arg calibrations_folder)/masks/$(arg mrs_id)_$(arg left).png", "$(arg calibrations_folder)/masks/$(arg mrs_id)_$(arg right).png", "$(arg calibrations_folder)/masks/$(arg mrs_id)_$(arg back).png"] </rosparam
 ```
-By default, we store our mask files in the `mrs_uav_general` ROS package, under `config/uvdar_calibrations/masks` in the format of `XXX_YYYY.png` where `XXX` is the `MRS_ID` of the UAV frame and `YYYY` is the camera device ID.
+By default, we store our mask files in the [`mrs_uav_deployment`](https://github.com/ctu-mrs/mrs_uav_deployment) ROS package, under `config/uvdar_calibrations/masks` in the format of `XXX_YYYY.png` where `XXX` is the `MRS_ID` of the UAV frame and `YYYY` is the camera device ID.
 
 ## Calibration
 Last step is to calibrate the cameras.
