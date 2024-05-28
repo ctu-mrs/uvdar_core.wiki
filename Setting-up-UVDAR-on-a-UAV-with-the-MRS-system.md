@@ -125,7 +125,7 @@ Click on `Extract UV markers` to get the marker positions.
 Next, click on `Calibration` to get a rough calibration done.
 With the calibration pattern used in the images in the fork's README, the pattern size is 6x4, since the intervals **between** the markers are counted and the squares the markers form are 50x50mm.
 Otherwise, use the default values.
-If calibration succeeded, the next is to find the camera center by clicking on `Find Center`. This step takes a relatively long time.
+If the calibration succeeded, the next step is to find the camera center by clicking on `Find Center`. This step takes a relatively long time.
 Once done, click on `Refine calibration` to improve the calibration with the new knowledge of the position of the camera center.
 You can view the calibration results with `Reproject on images` and `Show calib results`. If the calibration went ell, the average error should be under 2 pixels.
 Export the calibration by clicking `Export Data`.
