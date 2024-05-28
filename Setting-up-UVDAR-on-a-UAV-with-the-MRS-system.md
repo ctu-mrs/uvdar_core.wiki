@@ -113,7 +113,7 @@ This script depends on [termviz](https://github.com/carzum/termviz).
 It selects a specific camera (select by editing the associated `.yml` file), activates it with similar exposure rate as what is used in deployment and starts recording its output into a `rosbag`.
 A `termviz` tab will be opened - press `i` to switch it to video mode to see a rough camera view.
 Activate the calibration pattern and move it across the camera image.
-The views that are usable are those where all the markers in the calibration pattern are simultaneously visible
+The views that are usable are those where all the markers in the calibration pattern are simultaneously visible.
 You should have views that densely cover the center of the image, as well as views that densely cover each individual image corner and centers of the sides. Lastly, you should also have views that sparsely cover as large a part of the image as possible with the pattern.
 Once done, stop the `rosbag` recording and transfer the `.bag` file into a computer with graphical output.
 Play it back and store images with the desired views (`rqt_image_view` has this capability) in the format `i_##.jpg` where ## is the number of the image.
@@ -123,10 +123,10 @@ Copy these images into the `OCamCalib` folder and run the `[ocam_calib.m](https:
 Load in all the images by setting the `i_` prefix and `jpg` format.
 Click on `Extract UV markers` to get the marker positions.
 Next, click on `Calibration` to get a rough calibration done.
-With the calibration pattern used in the images in README, the pattern size is 6x4, since the intervals **between** the markers are counted and the squares the markers form are 50x50mm.
+With the calibration pattern used in the images in the fork's README, the pattern size is 6x4, since the intervals **between** the markers are counted and the squares the markers form are 50x50mm.
 Otherwise, use the default values.
 If calibration succeeded, the next is to find the camera center by clicking on `Find Center`. This step takes a relatively long time.
-Once done, click on `Refine calibration to improve the calibration with the new knowledge of the position of the camera center.
+Once done, click on `Refine calibration` to improve the calibration with the new knowledge of the position of the camera center.
 You can view the calibration results with `Reproject on images` and `Show calib results`. If the calibration went ell, the average error should be under 2 pixels.
 Export the calibration by clicking `Export Data`.
 The resulting text file must be linked in the real-world `launch` file in the `calib_files` parameter of the `uvdar_pose_calculator_node` as
