@@ -110,7 +110,8 @@ By calibration, we mean geometrical calibraiton.
 To do this, you need [this fork](https://github.com/ctu-mrs/OCamCalib_UVDAR) of the OCamCalib toolbox and a calibration pattern such as the one described therein.
 You can use the `record_calibration.sh` for the BlueFOX cameras (or `record_calibration_basler.sh` for the Basler cameras) in the `scripts/utilities` folder.
 This script depends on [termviz](https://github.com/carzum/termviz), but you can alternatively use `rqt_image_view` to display the camera output.
-It selects a specific camera (select by editing the associated `.yml` file), activates it with similar exposure rate as what is used in deployment and starts recording its output into a `rosbag`.
+It selects the last of the connected cameras - it is best to disconnect all but the one currently being calibrated or in the Basler camera case you select one by editing the associated `.yml` file.
+Once run, it activates the chosen camera with similar exposure rate as what is used in deployment and starts recording its output into a `rosbag`.
 A `termviz` tab will be opened - press `i` to switch it to video mode to see a rough camera view.
 Activate the calibration pattern and move it across the camera image.
 The views that are usable are those where all the markers in the calibration pattern are simultaneously visible.
